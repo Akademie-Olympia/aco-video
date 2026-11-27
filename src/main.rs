@@ -286,6 +286,10 @@ fn build(gtk_app: &adw::Application) -> Result<Rc<App>, String> {
         "Abspielen / Pause (Leertaste)",
     );
     play.add_css_class("circular");
+    let back =
+        aco_common::icon_button("media-seek-backward-symbolic", "10 Sekunden zurück (Links)");
+    let forward =
+        aco_common::icon_button("media-seek-forward-symbolic", "10 Sekunden vor (Rechts)");
     let elapsed = gtk::Label::builder()
         .label("0:00")
         .css_classes(["numeric", "caption"])
@@ -315,7 +319,9 @@ fn build(gtk_app: &adw::Application) -> Result<Rc<App>, String> {
         .css_classes(["toolbar", "osd", "video-controls"])
         .build();
     for w in [
-        play.upcast_ref::<gtk::Widget>(),
+        back.upcast_ref::<gtk::Widget>(),
+        play.upcast_ref(),
+        forward.upcast_ref(),
         elapsed.upcast_ref(),
         scale.upcast_ref(),
         remaining.upcast_ref(),
@@ -360,7 +366,11 @@ fn build(gtk_app: &adw::Application) -> Result<Rc<App>, String> {
         .child(&empty_open)
         .build();
     let empty_view = adw::ToolbarView::new();
-    empty_view.add_top_bar(&adw::HeaderBar::new());
+    empty_view.add_top_bar(
+        &adw::HeaderBar::builder()
+            .css_classes(["aco-titlebar"])
+            .build(),
+    );
     empty_view.set_content(Some(&empty));
 
     let stack = gtk::Stack::new();
@@ -371,6 +381,7 @@ fn build(gtk_app: &adw::Application) -> Result<Rc<App>, String> {
     let window = adw::ApplicationWindow::builder()
         .application(gtk_app)
         .title("Video")
+        .css_classes(["aco-workspace"])
         .default_width(1024)
         .default_height(600)
         .content(&toasts)
@@ -399,6 +410,13 @@ fn build(gtk_app: &adw::Application) -> Result<Rc<App>, String> {
         let app = app.clone();
         move |_| app.player.toggle()
     });
+    for (button, seconds) in [(&back, -10.0), (&forward, 10.0)] {
+        let app = app.clone();
+        button.connect_clicked(move |_| {
+            app.seek_by(seconds);
+            app.show_controls();
+        });
+    }
     fullscreen.connect_clicked({
         let app = app.clone();
         move |_| app.toggle_fullscreen()
@@ -506,11 +524,27 @@ fn build(gtk_app: &adw::Application) -> Result<Rc<App>, String> {
 
     // Keyboard.
     let keys = gtk::EventControllerKey::new();
+    keys.set_propagation_phase(gtk::PropagationPhase::Capture);
     keys.connect_key_pressed({
         let app = app.clone();
+        let volume_menu = volume_button.downgrade();
         move |_, key, _, modifiers| {
+            if app.stack.visible_child_name().as_deref() != Some("video")
+                || app.tracks_menu.is_active()
+                || volume_menu.upgrade().is_some_and(|menu| menu.is_active())
+                || modifiers
+                    .intersects(gdk::ModifierType::CONTROL_MASK | gdk::ModifierType::ALT_MASK)
+            {
+                return glib::Propagation::Proceed;
+            }
             let shift = modifiers.contains(gdk::ModifierType::SHIFT_MASK);
             match key {
+                gdk::Key::space
+                    if gtk::prelude::GtkWindowExt::focus(&app.window)
+                        .is_some_and(|widget| widget.is::<gtk::Button>()) =>
+                {
+                    return glib::Propagation::Proceed;
+                }
                 gdk::Key::space | gdk::Key::k => app.player.toggle(),
                 gdk::Key::Left => app.seek_by(if shift { -60.0 } else { -10.0 }),
                 gdk::Key::Right => app.seek_by(if shift { 60.0 } else { 10.0 }),
