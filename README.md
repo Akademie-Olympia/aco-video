@@ -1,6 +1,6 @@
 # ACO Video (`aco-video`)
 
-A calm video player: GStreamer plays practically every format (with gst-libav) and hands frames to GTK through gtk4paintablesink. Floating controls that fade while playing, subtitles (embedded, or a .srt/.ass next to the file), audio tracks, and long videos continue where they stopped.
+A calm video player: GStreamer plays practically every format (with gst-libav) and hands frames to GTK through gtk4paintablesink. Floating controls that fade while playing, subtitles (embedded, or a .srt/.ass next to the file), audio tracks, and long videos continue where they stopped. The player buttons and arrow keys skip 10 seconds.
 
 Native app in Rust with GTK 4 and libadwaita: it follows the ACO theme (profile, light/dark, accent) through
 aco-gtk4 without code of its own, starts on demand and keeps nothing in the background. Shared parts (app start,
