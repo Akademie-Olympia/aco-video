@@ -1,0 +1,207 @@
+# German translations of ACO Video.
+msgid ""
+msgstr ""
+"Project-Id-Version: aco-video\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "10 seconds back (←)"
+msgstr "10 Sekunden zurück (←)"
+
+msgid "10 seconds forward (→)"
+msgstr "10 Sekunden vor (→)"
+
+msgid "A disc in the drive, a disc image (.iso, .img) or a folder with VIDEO_TS."
+msgstr "Eine Disc im Laufwerk, ein Disc-Abbild (.iso, .img) oder ein Ordner mit VIDEO_TS."
+
+msgid "About Video"
+msgstr "Über Video"
+
+msgid "An http or https address of a video or stream."
+msgstr "Eine http- oder https-Adresse eines Videos oder Streams."
+
+msgid "Audio track {}"
+msgstr "Tonspur {}"
+
+msgid "Back to normal"
+msgstr "Zurück auf normal"
+
+msgid "Back to the start page (Esc)"
+msgstr "Zurück zur Startseite (Esc)"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Cannot play the disc: {} (encrypted DVDs need libdvdcss)"
+msgstr "Die Disc kann nicht abgespielt werden: {} (verschlüsselte DVDs brauchen libdvdcss)"
+
+msgid "Cannot play: {}"
+msgstr "Kann nicht abgespielt werden: {}"
+
+msgid "Chapter {}"
+msgstr "Kapitel {}"
+
+msgid "Chapters"
+msgstr "Kapitel"
+
+msgid "Continue watching"
+msgstr "Weiterschauen"
+
+msgid "Continue where I stopped"
+msgstr "Dort weitermachen, wo ich aufgehört habe"
+
+msgid "Continuing at {}"
+msgstr "Weiter bei {}"
+
+msgid "DVD folder"
+msgstr "DVD-Ordner"
+
+msgid "DVD · arrow keys and Enter in menus, D opens the disc menu"
+msgstr "DVD · Pfeiltasten und Enter in Menüs, D öffnet das Disc-Menü"
+
+msgid "Disc image"
+msgstr "Disc-Abbild"
+
+msgid "Disc image …"
+msgstr "Disc-Abbild …"
+
+msgid "Disc in the drive"
+msgstr "Disc im Laufwerk"
+
+msgid "Drop a video here, or open a file, a DVD or a stream."
+msgstr "Ein Video hierher ziehen oder eine Datei, eine DVD oder einen Stream öffnen."
+
+msgid "Folder …"
+msgstr "Ordner …"
+
+msgid "Full screen (F)"
+msgstr "Vollbild (F)"
+
+msgid "Load subtitles"
+msgstr "Untertitel laden"
+
+msgid "Load subtitles from a file …"
+msgstr "Untertitel aus Datei laden …"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Muted"
+msgstr "Stumm"
+
+msgid "Next file of the folder or playlist, after a short countdown"
+msgstr "Nächste Datei des Ordners oder der Wiedergabeliste, nach kurzem Countdown"
+
+msgid "Next video (N)"
+msgstr "Nächstes Video (N)"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Normal speed"
+msgstr "Normale Geschwindigkeit"
+
+msgid "Open stream address"
+msgstr "Stream-Adresse öffnen"
+
+msgid "Open stream address …"
+msgstr "Stream-Adresse öffnen …"
+
+msgid "Open video"
+msgstr "Video öffnen"
+
+msgid "Open video …"
+msgstr "Video öffnen …"
+
+msgid "Play"
+msgstr "Abspielen"
+
+msgid "Play / pause (Space)"
+msgstr "Abspielen / Pause (Leertaste)"
+
+msgid "Play DVD or disc image …"
+msgstr "DVD oder Disc-Abbild abspielen …"
+
+msgid "Play a DVD"
+msgstr "DVD abspielen"
+
+msgid "Play now"
+msgstr "Jetzt abspielen"
+
+msgid "Play the next video automatically"
+msgstr "Nächstes Video automatisch abspielen"
+
+msgid "Playback"
+msgstr "Wiedergabe"
+
+msgid "Playlist"
+msgstr "Wiedergabeliste"
+
+msgid "Playlist (L)"
+msgstr "Wiedergabeliste (L)"
+
+msgid "Preferences"
+msgstr "Einstellungen"
+
+msgid "Show elapsed or remaining time"
+msgstr "Vergangene oder verbleibende Zeit anzeigen"
+
+msgid "Sound on"
+msgstr "Ton an"
+
+msgid "Speed"
+msgstr "Geschwindigkeit"
+
+msgid "Speed (− slower, + faster, Backspace normal)"
+msgstr "Geschwindigkeit (− langsamer, + schneller, Rücktaste normal)"
+
+msgid "Start over"
+msgstr "Von vorn"
+
+msgid "Starts in {} s"
+msgstr "Startet in {} s"
+
+msgid "Subtitle size"
+msgstr "Untertitelgröße"
+
+msgid "Subtitles and audio"
+msgstr "Untertitel und Ton"
+
+msgid "Subtitles off"
+msgstr "Untertitel aus"
+
+msgid "Subtitles on"
+msgstr "Untertitel an"
+
+msgid "Subtitles {}"
+msgstr "Untertitel {}"
+
+msgid "This folder contains no VIDEO_TS"
+msgstr "Dieser Ordner enthält kein VIDEO_TS"
+
+msgid "Up next"
+msgstr "Als Nächstes"
+
+msgid "Use an address starting with http:// or https://"
+msgstr "Bitte eine Adresse mit http:// oder https:// verwenden"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video cannot play"
+msgstr "Video kann nicht abspielen"
+
+msgid "Videos longer than two minutes start at the last position"
+msgstr "Videos über zwei Minuten starten an der letzten Stelle"
+
+msgid "Volume (↑ ↓, M mutes)"
+msgstr "Lautstärke (↑ ↓, M schaltet stumm)"
+
+msgid "{} left"
+msgstr "noch {}"
+
+msgid "{} of {}"
+msgstr "{} von {}"

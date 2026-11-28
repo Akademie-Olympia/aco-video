@@ -1,12 +1,15 @@
 [Desktop Entry]
 Type=Application
 Name=Video
-GenericName=Videoplayer
-Comment=Videos und Filme abspielen
+GenericName=Video Player
+GenericName[de]=Videoplayer
+Comment=Play videos, films and DVDs
+Comment[de]=Videos, Filme und DVDs abspielen
 Exec=aco-video %U
 Icon=multimedia-video-player
 Terminal=false
 Categories=AudioVideo;Video;Player;GTK;
-MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/mpeg;video/ogg;video/x-flv;video/3gpp;
-Keywords=Video;Film;Movie;Player;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/vnd.avi;video/mpeg;video/mp2t;video/ogg;video/x-ogm+ogg;video/x-theora+ogg;video/x-flv;video/3gpp;video/3gpp2;video/x-ms-wmv;video/x-m4v;application/x-cd-image;application/x-iso9660-image;x-content/video-dvd;
+Keywords=Video;Film;Movie;Player;DVD;Stream;
+Keywords[de]=Video;Film;Player;DVD;Stream;
 StartupNotify=true
