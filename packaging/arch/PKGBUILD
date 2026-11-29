@@ -2,7 +2,7 @@
 pkgname=aco-arch-dotfiles-video
 pkgver=0.2.0
 pkgrel=1
-pkgdesc='ACO Video: video player (Rust, GTK 4)'
+pkgdesc='ACO Video: video player for files, DVDs and streams (Rust, GTK 4)'
 arch=('x86_64' 'aarch64')
 url='https://github.com/Akademie-Olympia/aco-video'
 license=('MIT')
